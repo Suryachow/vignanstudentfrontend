@@ -1,0 +1,49 @@
+# =============================================================
+# Vignan Backend – .gitignore
+# =============================================================
+
+# Environment files (NEVER commit secrets)
+.env
+.env.production
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+venv/
+env/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Database / migration artefacts
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Uploads (if stored locally in dev)
+uploads/

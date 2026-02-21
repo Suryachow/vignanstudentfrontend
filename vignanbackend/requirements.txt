@@ -1,0 +1,51 @@
+# =============================================================
+# Vignan Admissions Backend – Python Dependencies
+# =============================================================
+# Install: pip install -r requirements.txt
+# Pinned versions for AWS EC2 reproducibility.
+
+# --- Web Framework ---
+fastapi==0.109.2
+# Uvicorn with standard extras (includes uvloop, httptools) for high performance
+uvicorn[standard]==0.27.1
+
+# --- Database (PostgreSQL async) ---
+SQLAlchemy==2.0.46
+asyncpg==0.31.0          # async PostgreSQL driver (used in DATABASE_URL)
+psycopg2-binary==2.9.9   # sync driver (used by migrate_documents.py)
+
+# --- Data Validation ---
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# --- Environment Config ---
+python-dotenv==1.2.1
+
+# --- AWS S3 Storage ---
+boto3==1.42.54
+botocore==1.42.54
+
+# --- Data Processing ---
+pandas==2.1.4
+openpyxl==3.1.2          # for Excel upload support (pd.read_excel)
+
+# --- Async / IO ---
+aiofiles==25.1.0
+
+# --- HTTP Client ---
+httpx==0.28.1
+
+# --- Email ---
+Jinja2==3.1.6            # email templates
+
+# --- Auth ---
+PyJWT==2.8.0             # JWT token creation/verification
+passlib[bcrypt]==1.7.4   # password hashing
+
+# --- Security / Rate Limiting ---
+python-multipart==0.0.9  # required for UploadFile (form data parsing)
+
+# --- Production Quality ---
+# Gunicorn is not needed (uvicorn handles workers via --workers flag)
+# Keep these for dev:
+# watchfiles==0.21.0     # hot-reload (uvicorn --reload)
